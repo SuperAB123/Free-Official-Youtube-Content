@@ -158,7 +158,7 @@ Also a big thanks to [all the members of the FMHY Discord server](https://github
 
 [**DreamWorks Madagascar**](https://www.youtube.com/@DreamWorksMadagascar) (Short clips from the movies and long clips or even full episodes from the kids cartoon)
 
-[**Family guy**](https://www.youtube.com/@FamilyGuyFOX) (clips and playlists of full episodes)
+[**Family Guy**](https://www.youtube.com/@FamilyGuyFOX) (clips and playlists of full episodes)
 
 [**Foot 2 Rue**](https://www.youtube.com/@foot2rueextreme/videos) (All full episodes, French only)
 
@@ -208,7 +208,9 @@ Also a big thanks to [all the members of the FMHY Discord server](https://github
 
 [**Oddbods**](https://www.youtube.com/@oddbods) (Full episodes and compilations of the 3D animated comedy)
 
-[**Oggy and the Cockroaches**](https://www.youtube.com/@oggy) (full episodes and live re-runs of seasons)
+[**Oggy and the Cockroaches**](https://www.youtube.com/@oggy) (Full episodes and live re-runs of seasons)
+
+[**Patrick Star Official**](https://www.youtube.com/@PatrickStarOfficial) (Clips and compilations)
 
 [**Popeye And Friends Official**](https://www.youtube.com/@PopeyeAndFriendsOfficial) (Classic Popeye cartoons)
 
@@ -329,6 +331,8 @@ Also a big thanks to [all the members of the FMHY Discord server](https://github
 [**Netflix Family**](https://www.youtube.com/@netflixfamily) (Clips, compilations and extra content)
 
 [**Nick Jr**](https://www.youtube.com/@nickjr) (Clips and full episodes)
+
+[**Nick Kid**](https://www.youtube.com/@nickelodeonkid) (Clips, compilations and full episodes)
 
 [**Nickelodeon**](https://www.youtube.com/@nickelodeon) (Clips, compilations, live events)
 
