@@ -16,8 +16,6 @@ This list will only focus on official YouTube channels who have the rights to po
 
 Also a big thanks to [all the members of the FMHY Discord server](https://github.com/fmhy/FMHY/wiki/FMHY-Discord) for suggesting me most of these channels
 
-#### If you enjoy using this list, a star on github would be greatly appreciated! [If you want me to support me and the list, use my referral link next time you renew/buy your TorBox subscription!](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3) You receive an extra 7 days times the number of months purchased added to the plan you purchased [if you use my referral code.](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3) 
-
 ### Table Of Contents
 
 [Anime](#Anime)
@@ -1564,19 +1562,10 @@ A big thank you to everyone who has contributed to making this list awesome! You
 [Made with ❤️ by awesome people](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3)
 
 #### If you enjoy using this list, a star on github would be greatly appreciated!
-#### [If you want me to support me and the list, use my referral link next time you renew/buy your TorBox subscription!](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3) You receive an extra 7 days times the number of months purchased added to the plan you purchased [if you use my referral code.](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3)  
-[Buy second hand Blu-rays(1080p/4K and lossless audio) and DVDs(480p and audio on par with streaming services) of the movies and shows you love and will watch more than once, they are cheap af, often have extra content, you can keep and watch it forever and no one can take it away.](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3)
-#### If you enjoy using this list, a star on github would be greatly appreciated! [If you want me to support me and the list, use my referral link next time you renew/buy your TorBox subscription!](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3) You receive an extra 7 days times the number of months purchased added to the plan you purchased [if you use my referral code.](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3)  
-[Awesome list of official YouTube channels offering Movies, Anime, Cartoons, Documentaries, TV Shows & More. Includes content like Frozen shorts, Disney's Parks, TV & movie clips & clip compilations, Pokemon, SpongeBob, Breaking Bad, Harry Potter, HBO, BBC, WWE, NBA, F1, UFC, NASA, NFL, Sony, Universal, MLB, Netflix, DC, FIFA, Netflix, PGA, Apple TV, Tangled: The Series, GLITCH, Dreamworks](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3)
-#### [If you want me to support me and the list, use my referral link next time you renew/buy your TorBox subscription!](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3) You receive an extra 7 days times the number of months purchased added to the plan you purchased [if you use my referral code.](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3)  
-#### If you enjoy using this list, a star on github would be greatly appreciated! [If you want me to support me and the list, use my referral link next time you renew/buy your TorBox subscription!](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3) You receive an extra 7 days times the number of months purchased added to the plan you purchased [if you use my referral code.](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3)  
+
+Awesome list of official YouTube channels offering Movies, Anime, Cartoons, Documentaries, TV Shows & More. Includes content like Frozen shorts, Disney's Parks, TV & movie clips & clip compilations, Pokemon, SpongeBob, Breaking Bad, Harry Potter, HBO, BBC, WWE, NBA, F1, UFC, NASA, NFL, Sony, Universal, MLB, Netflix, DC, FIFA, Netflix, PGA, Apple TV, Tangled: The Series, GLITCH, Dreamworks
 #### Contributors have worked very hard on writing and maintaining this list! 
-#### If you enjoy using this list, a star on github would be greatly appreciated! [If you want me to support me and the list, use my referral link next time you renew/buy your TorBox subscription!](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3) You receive an extra 7 days times the number of months purchased added to the plan you purchased [if you use my referral code.](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3)  
-#### [If you want me to support me and the list, use my referral link next time you renew/buy your TorBox subscription!](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3) You receive an extra 7 days times the number of months purchased added to the plan you purchased [if you use my referral code.](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3)  
-Including a channel or website on here does not mean that I endose or agree with everything that they say or do. 
-#### [If you want me to support me and the list, use my referral link next time you renew/buy your TorBox subscription!](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3) You receive an extra 7 days times the number of months purchased added to the plan you purchased [if you use my referral code.](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3)  
-[Original list on Rentry](https://rentry.co/Free-Official-Youtube-Content)
-#### [If you want me to support me and the list, use my referral link next time you renew/buy your TorBox subscription!](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3) You receive an extra 7 days times the number of months purchased added to the plan you purchased [if you use my referral code.](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3)  
+
 <a href="https://star-history.dera.page/#SuperAB123/Free-Official-Youtube-Content&type=date">
  <picture>
    <source media="(prefers-color-scheme: dark)" srcset="https://star-history.dera.page/svg?repos=SuperAB123/Free-Official-Youtube-Content&type=date&theme=dark&legend=top-left" />
@@ -1584,11 +1573,6 @@ Including a channel or website on here does not mean that I endose or agree with
    <img alt="Star History Chart" src="https://star-history.dera.page/svg?repos=SuperAB123/Free-Official-Youtube-Content&type=date&legend=top-left" />
  </picture>
 </a>
-
-#### [If you want me to support me and the list, use my referral link next time you renew/buy your TorBox subscription!](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3) You receive an extra 7 days times the number of months purchased added to the plan you purchased [if you use my referral code.](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3)  
-###### Always read `README.md` and `CONTRIBUTING.md` in full first before you [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/SuperAB123/Free-Official-Youtube-Content)! Contributors have worked very hard on writing and maintaining this list! 
-#### [If you want me to support me and the list, use my referral link next time you renew/buy your TorBox subscription!](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3) You receive an extra 7 days times the number of months purchased added to the plan you purchased [if you use my referral code.](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3)  
-
 
 <a href="https://star-history.dera.page/#SuperAB123/Free-Official-Youtube-Content&type=timeline">
  <picture>
@@ -1598,5 +1582,3 @@ Including a channel or website on here does not mean that I endose or agree with
  </picture>
 </a>
 
-# [If you want me to support me and the list, use my referral link next time you renew/buy your TorBox subscription!](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3) You receive an extra 7 days times the number of months purchased added to the plan you purchased [if you use my referral code.](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3)  
-You receive an extra 7 days times the number of months purchased added to the plan you purchased [if you use my referral code.](https://torbox.app/subscription?referral=d14ecebf-c144-4548-9762-501bd6cd62a3)  
